@@ -1,0 +1,2 @@
+Q1: Fetch posts data from JSONPlaceholder API and save to a file. Refer the slides.
+Q2: Create a weather app that takes city input and displays forecast
