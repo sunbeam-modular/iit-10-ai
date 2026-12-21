@@ -1,0 +1,11 @@
+Q1:
+Design a Streamlit-based ChatBot application with a sidebar to switch between Groq and Ollama. The app should accept a user question and display responses using Groq’s cloud LLM and a locally running LM Studio model. Also maintain and display the complete chat history of user questions and model responses. 
+
+Q2:
+Create a Streamlit application that allows users to upload a CSV file and view its schema. Use an LLM to convert user questions into SQL queries, execute them on the CSV data using pandasql, and explain the results in simple English.
+
+Q3:
+Create a Streamlit application that takes a city name as input from the user. Fetch the current weather using a Weather API and use an LLM to explain the weather conditions in simple English.
+
+Q4:
+A text file (below 4kb) contains some information. User asks the question for the same and LLM should generate correct answer only from the text context.
