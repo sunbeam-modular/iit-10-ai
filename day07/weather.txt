@@ -1,0 +1,11 @@
+Weather Summary for Pune
+========================
+Condition: Overcast clouds
+Current Temperature: 23.56 °C
+Feels Like Temperature: 22.42 °C
+Humidity: 17%
+Wind Speed: 2.66 m/s
+Pressure: 1017 hPa
+Visibility: 10 km
+
+Difference (Current - Feels Like): 1.14 °C

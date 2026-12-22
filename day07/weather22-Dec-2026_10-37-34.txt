@@ -1,0 +1,16 @@
+Weather Summary for Pune
+========================
+Date/Time: 22-Dec-2026 10:37:34
+
+Condition: Overcast clouds
+Temperature: 23.56 °C
+Feels Like: 22.42 °C
+Min Temp: 23.56 °C
+Max Temp: 23.56 °C
+Humidity: 17%
+Pressure: 1017 hPa
+Wind Speed: 2.66 m/s (Gust: 3.67 m/s)
+Visibility: 10000 m
+Cloud Cover: 99%
+
+Difference (Temperature - Feels Like): 1.14 °C
