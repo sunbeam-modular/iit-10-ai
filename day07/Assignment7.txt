@@ -1,0 +1,28 @@
+
+Q1 Student Assistant Agent
+Create a Student Assistant Agent with the following tools:
+1. Search Student: Search student details using Roll Number.
+2. Check Marks: Get student marks.
+3. Calculate Percentage: Calculate student percentage.
+4. Check Result: Display Pass or Fail.
+
+Q2. Banking Assistant Agent
+Create a Banking Assistant Agent with the following tools:
+1. Check Balance: Check account balance.
+2. Deposit Money: Add money to an account.
+3. Withdraw Money: Withdraw money from an account.
+4. Transaction History: Display recent transactions.
+
+Q3. Library Assistant Agent
+Create a Library Assistant Agent with the following tools:
+1. Search Book: Search books by title.
+2. Check Availability: Check book availability.
+3. Issue Book: Issue a book to a student.
+4. Return Book: Return an issued book.
+
+using @tool decorator.
+• Build an agent with all tools and test with prompts requiring tool usage.
+• Inspect message history to understand tool-calling flow.
+• Implement a logging middleware and observe its output during agent
+execution.
+
