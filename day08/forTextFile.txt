@@ -1,0 +1,51 @@
+from pathlib import Path
+
+# Folder containing TXT files
+folder_path = r"D:\Nilesh\Internship\IIT-10\GenAI\private\fake-resumes"
+
+folder = Path(folder_path)
+
+# Get all TXT file paths
+txt_paths = [str(path) for path in folder.glob("*.txt")]
+
+# Separate -- TXT contents, metadata, and file names
+resume_texts = []
+resume_infos = []
+resume_ids = []
+
+for txt_path in txt_paths:
+
+    # Read TXT file
+    with open(txt_path, "r", encoding="utf-8") as file:
+        text = file.read()
+
+    resume_texts.append(text)
+
+    # Store metadata
+    path = Path(txt_path)
+    info = {
+        "file_name": path.name,
+        "file_extension": path.suffix,
+        "file_size": path.stat().st_size
+    }
+
+    resume_infos.append(info)
+    resume_ids.append(path.name)
+
+print("Number of documents:", len(resume_texts), "\n")
+
+# Print file names
+for id in resume_ids:
+    print("id:", id)
+
+print("-" * 40)
+
+# Print metadata
+for info in resume_infos:
+    print("info:", info, "\n")
+
+print("-" * 40)
+
+# Print file contents
+for text in resume_texts:
+    print("text:", text, "\n\n")
